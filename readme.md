@@ -1,3 +1,3 @@
 <h1>Git gyakorlás 02<h1>
-<p>Készítette: <b>Bártfay Bence<b><p>
+<p>Készítette: <strong>Bártfay Bence<strong><p>
 <p>2026. 12. 04.<p>
