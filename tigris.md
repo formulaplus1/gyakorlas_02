@@ -22,3 +22,10 @@ A fehér tigrisekkel kapcsolatos leggyakoribb genetikai problémák a következ�
 
     <li>Csont- és izomrendellenességek: A túlzott inbreeding (rokonok közötti párosodás) gyakran vezet csontproblémákhoz, például görbe lábakhoz vagy ízületi rendellenességekhez.</li>
 </ul>
+<h2>A fehér tigrisek védelme és megőrzése</h2>
+
+Manapság a fehér tigrisek állatkertekben és szórakoztatóipari eseményeken is népszerűek, ám egyre inkább hangsúlyozzák a megőrzési programok fontosságát. Mivel ezek az állatok sok esetben genetikai problémákkal küzdenek, fontos, hogy az emberek tisztában legyenek azzal, hogy a fehér tigris nemcsak a természetes kiválóság, hanem a genetikai diverzitás megőrzésének is fontos része. A fehér tigrisekkel kapcsolatos felelősségteljes tenyésztési és védelmi programok segíthetnek abban, hogy ezek a lenyűgöző állatok ne csupán látványosságként, hanem a természetvédelmi erőfeszítések részeként is szerepeljenek.
+
+A fehér tigris helyzete a természetvédelem szempontjából összetett, mivel az állatkertekben történő tartás és tenyésztés gyakran nem segíti elő a faj valódi megőrzését. A fehér tigrisek szaporítása nem járul hozzá a vadon élő bengáli tigris populációjának növeléséhez, és a faj megmentését is inkább a természetes élőhelyek megóvásával és a vadon élő populációk védelmével kellene támogatni.
+
+<a href="https://hu.wikipedia.org/wiki/Feh%C3%A9r_tigris">További információk</a>
